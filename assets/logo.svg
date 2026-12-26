@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 28 844 844" role="img" aria-label="Ice House">
+<defs><linearGradient id="i" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f6fb"/><stop offset="1" stop-color="#d9e7f3"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4f7fb"/><stop offset="1" stop-color="#c3d0de"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24262c"/><stop offset="1" stop-color="#0c0d10"/></linearGradient></defs>
+<circle cx="450" cy="450" r="421" fill="url(#i)"/>
+<path d="M366 42v42M534 42v42M366 816v42M534 816v42" stroke="#c8102e" stroke-width="31"/>
+<circle cx="450" cy="450" r="352" fill="none" stroke="#c8102e" stroke-width="42"/>
+<circle cx="450" cy="450" r="296" fill="#0b1f3a" stroke="#1b3f78" stroke-width="7"/>
+<g fill="none" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"><path d="M613 240 280 652 158 562" stroke="url(#s)"/><path d="M287 240 620 652 742 562" stroke="url(#s)"/></g>
+<path d="m299 255 48 60M601 255l-48 60" stroke="#c8102e" stroke-width="54"/>
+<path d="M345 423v40c0 22 47 39 105 39s105-17 105-39v-40z" fill="url(#p)"/><ellipse cx="450" cy="423" rx="105" ry="39" fill="#2d3038"/><ellipse cx="450" cy="423" rx="79" ry="27" fill="none" stroke="#535968" stroke-width="5"/>
+</svg>

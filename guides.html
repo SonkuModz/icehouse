@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guides: Ice House</title>
+<meta name="description" content="Simple steps for playing and modding NHL games with Ice House tools, plus common questions.">
+<meta property="og:title" content="Guides: Ice House">
+<meta property="og:description" content="Simple steps for playing and modding NHL games with Ice House tools, plus common questions.">
+<meta name="theme-color" content="#04142f">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch{}</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="./"><img src="assets/logo.svg" alt="" width="44" height="44">Ice House</a>
+<nav aria-label="Main"><a href="./">Home</a><a href="projects.html">Projects</a><a href="guides.html" aria-current=page>Guides</a><a href="team.html">Team</a></nav><button id="theme" type="button" aria-label="Switch to light mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button><a class="btn" data-link="discord" href="https://discord.gg/CjRw5SpDd2">Discord</a></div></header>
+<main id="main">
+<section class="top"><div class="wrap"><h1>Guides</h1><p class="lead">Short steps to get you going. Each project's GitHub page has the full instructions.</p></div></section><div class="boards"></div>
+<div class="wrap sec guide"><nav class="toc" aria-label="Guides on this page"><a href="#before">Before you start</a><a href="#play24">Play NHL 24 on a PC</a><a href="#hms">Make your first mod</a><a href="#undo">Undo a mod</a><a href="#faq">Common questions</a></nav><div>
+<section id="before"><h2>Before you start</h2><ul><li>You need Windows 10 or 11, 64-bit.</li><li>You need your own copy of the game.</li><li>Copy your game folder and saves somewhere safe.</li><li>Leave plenty of free space. NHL 24 on PC needs about 45 GB.</li></ul></section>
+<section id="play24"><h2>Play NHL 24 on a PC</h2><ol><li>Download <strong>NHL-24-Icehouse.exe</strong> from the <a href="https://github.com/MatusRiedl/nhl24-pc-icehouse/releases/latest">launcher's releases page</a>.</li><li>Put it in a folder of its own.</li><li>Open it and press <strong>Choose PKG folder</strong>. Pick the folder with your NHL 24 base game and 1.60 update.</li><li>Wait while it installs them.</li><li>Press <strong>Play NHL 24</strong>.</li></ol><p>It's a first version, so check the <a href="https://github.com/MatusRiedl/nhl24-pc-icehouse#%EF%B8%8F-known-issues">known issues</a> if something goes wrong.</p></section>
+<section id="hms"><h2>Make your first mod</h2><p>These steps use Hockey Modding Suite, the part of Super Tool you can download today.</p><ol><li>Download the zip from the <a href="https://github.com/SonkuModz/HockeyModdingSuite/releases/latest">releases page</a> and unzip it.</li><li>Copy <strong>oo2core_9_win64.dll</strong> next to <strong>HMS.exe</strong>. The app needs it to read the game, and we aren't allowed to include it.</li><li>Close the game and the emulator.</li><li>Open <strong>HMS.exe</strong> and pick your game. The first start takes about a minute.</li><li>Open <strong>Teams</strong>, choose a team and replace a logo with your own picture.</li><li>Start the game and look for your change.</li></ol></section>
+<section id="undo"><h2>Undo a mod</h2><ol><li>Close the game and the emulator.</li><li>Open the <strong>Mods</strong> page in Hockey Modding Suite.</li><li>Find the change and press <strong>Restore</strong>.</li></ol><p>If several mods changed the same thing, restore the newest one first.</p></section>
+<section id="faq"><h2>Common questions</h2>
+<details><summary>Can you send me the game?</summary><p>No. We don't share game files or links to them.</p></details>
+<details><summary>Does this work on a real PlayStation or Xbox?</summary><p>Our NHL 19, 24 and 27 tools are made for playing on a PC. We haven't tested them on a real console.</p></details>
+<details><summary>What does "In testing" mean?</summary><p>It works for us, but parts of it haven't been checked in game. Every project lists what has been checked.</p></details>
+<details><summary>Can I play online?</summary><p>Not with the NHL 24 PC launcher. Its online tab is still being built.</p></details>
+<details><summary>How do I report a problem?</summary><p>Tell us on Discord. Say which tool and version you used, which game, what you did and what happened. A screenshot helps.</p></details>
+</section></div></div>
+<noscript><p class="wrap sec">The project lists need JavaScript. You can also find our work at <a href="https://github.com/SonkuModz">github.com/SonkuModz</a>.</p></noscript>
+</main>
+<footer><div class="wrap">
+<p>Ice House is a fan project. It isn't made, approved or sponsored by EA SPORTS, the NHL, the NHLPA, Sony, or any team, league or TV network. Their names and logos belong to them.</p>
+<p>We don't share game files. You need your own copy of each game.</p>
+</div></footer>
+<script src="data/site.js"></script>
+<script src="data/projects.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
