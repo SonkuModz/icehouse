@@ -4,20 +4,19 @@ window.PROJECTS = [
   {
     "id": "recomp",
     "name": "NHL 24 Recompiled",
-    "by": "SonkuModz",
+    "status": "testing",
     "games": [
       "NHL 24"
     ],
-    "status": "testing",
+    "by": "SonkuModz",
     "version": "0.7.0 test build, not released yet",
     "summary": "NHL 24 running as a real Windows program, with no emulator.",
+    "checked": "Played for 44 minutes in one go without a crash, on one PC with an RTX 4060 Ti. It needs an NVIDIA card and your own copy of NHL 24. Online matches don't work, and Franchise hasn't been tested.",
     "points": [
-      "Full Play Now games with sound",
       "Up to 120 fps",
       "Loads mods without changing your game folder",
       "Keeps your saves in Documents, with a backup"
-    ],
-    "checked": "Played for 44 minutes in one go without a crash, on one PC with an RTX 4060 Ti. It needs an NVIDIA card and your own copy of NHL 24. Online matches don't work, and Franchise hasn't been tested."
+    ]
   },
   {
     "id": "supertool",
